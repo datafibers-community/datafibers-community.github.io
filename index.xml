@@ -7,10 +7,19 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>Copyright (c) 2026, DataFibers all rights reserved.</copyright>
-    <lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://datafibers-community.github.io/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Azure Private Link &amp; Private Endpoints: Engineering Secure, Isolated PaaS Access</title>
+      <link>https://datafibers-community.github.io/blog/2026/11/22/2026-11-22-azure-private-link--private-endpoints-engineering-secure-isolated-paas-access/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/blog/2026/11/22/2026-11-22-azure-private-link--private-endpoints-engineering-secure-isolated-paas-access/</guid>
+      <description>Azure Private Link &amp;amp; Private Endpoints: Engineering Secure, Isolated PaaS Access Cloud adoption has ushered in an era of agility and scalability, largely driven by Platform-as-a-Service (PaaS) offerings. Services like Azure Storage, Azure SQL Database, Azure Cosmos DB, and Azure Key Vault provide incredible power without the overhead of infrastructure management. However, this convenience often comes with a caveat: by default, many PaaS services are exposed with public endpoints, accessible over the internet.</description>
+    </item>
     
     <item>
       <title>Unveiling Godot&#39;s Core: A Deep Dive into its Architectural Underpinnings</title>

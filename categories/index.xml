@@ -132,7 +132,7 @@
     <item>
       <title>Cloud Architecture</title>
       <link>https://datafibers-community.github.io/categories/cloud-architecture/</link>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       
       <guid>https://datafibers-community.github.io/categories/cloud-architecture/</guid>
       <description></description>
@@ -328,6 +328,15 @@
     </item>
     
     <item>
+      <title>Networking</title>
+      <link>https://datafibers-community.github.io/categories/networking/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/categories/networking/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Observability  Monitoring</title>
       <link>https://datafibers-community.github.io/categories/observability--monitoring/</link>
       <pubDate>Sun, 03 May 2026 00:00:00 +0000</pubDate>
@@ -342,6 +351,15 @@
       <pubDate>Wed, 29 Jul 2026 00:00:00 +0000</pubDate>
       
       <guid>https://datafibers-community.github.io/categories/open-source/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Paas</title>
+      <link>https://datafibers-community.github.io/categories/paas/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/categories/paas/</guid>
       <description></description>
     </item>
     
@@ -369,6 +387,15 @@
       <pubDate>Sun, 16 Aug 2026 00:00:00 +0000</pubDate>
       
       <guid>https://datafibers-community.github.io/categories/robotics-engineering/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Security</title>
+      <link>https://datafibers-community.github.io/categories/security/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/categories/security/</guid>
       <description></description>
     </item>
     
