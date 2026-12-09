@@ -7,10 +7,20 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>Copyright (c) 2026, DataFibers all rights reserved.</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://datafibers-community.github.io/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Demystifying Azure Private Link and Private Endpoints: Architecture, DNS, and Traffic Flow</title>
+      <link>https://datafibers-community.github.io/blog/2026/12/09/2026-12-09-demystifying-azure-private-link-and-private-endpoints-architecture-dns-and-traffic-flow/</link>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/blog/2026/12/09/2026-12-09-demystifying-azure-private-link-and-private-endpoints-architecture-dns-and-traffic-flow/</guid>
+      <description>Welcome back to the DataFibers Community. Today, we are diving deep into one of the most critical networking pillars of Microsoft Azure: Azure Private Link and Private Endpoints.
+If you have ever needed to connect your on-premises environments or spoke VNets to Azure PaaS services (like Azure SQL, Azure Storage, or Cosmos DB) without exposing them to the public internet, you have likely encountered Private Endpoints. But how do they actually work under the hood?</description>
+    </item>
     
     <item>
       <title>Azure Private Link &amp; Private Endpoints: Engineering Secure, Isolated PaaS Access</title>
