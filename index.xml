@@ -7,10 +7,20 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>Copyright (c) 2026, DataFibers all rights reserved.</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://datafibers-community.github.io/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Demystifying Google Gemini: Architecture, Multimodality, and Under-the-Hood Inference Mechanics</title>
+      <link>https://datafibers-community.github.io/blog/2026/12/20/2026-12-20-demystifying-google-gemini-architecture-multimodality-and-under-the-hood-inference-mechanics/</link>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/blog/2026/12/20/2026-12-20-demystifying-google-gemini-architecture-multimodality-and-under-the-hood-inference-mechanics/</guid>
+      <description>Welcome back to the DataFibers Community technical deep-dive series. Today, we are cracking open Google&amp;rsquo;s Gemini architecture. Moving past the marketing buzzwords, we will explore how Gemini natively integrates text, code, audio, image, and video modalities from the ground up, moving past the bolted-on encoder paradigm of earlier multi-modal models.
+1. Architectural Evolution: Native Multimodality Traditional multi-modal LLMs rely on modality-specific encoders (e.g., CLIP for images, Whisper for audio) that project external embeddings into a text-centric LLM latent space.</description>
+    </item>
     
     <item>
       <title>Demystifying Azure Private Link and Private Endpoints: Architecture, DNS, and Traffic Flow</title>

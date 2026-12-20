@@ -3,6 +3,11 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://datafibers-community.github.io/blog/2026/12/20/2026-12-20-demystifying-google-gemini-architecture-multimodality-and-under-the-hood-inference-mechanics/</loc>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://datafibers-community.github.io/blog/2026/12/09/2026-12-09-demystifying-azure-private-link-and-private-endpoints-architecture-dns-and-traffic-flow/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
   </url>
@@ -575,7 +580,7 @@
   
   <url>
     <loc>https://datafibers-community.github.io/blog/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   
@@ -727,7 +732,7 @@
   
   <url>
     <loc>https://datafibers-community.github.io/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   
@@ -883,7 +888,7 @@
   
   <url>
     <loc>https://datafibers-community.github.io/tags/gemeni/</loc>
-    <lastmod>2026-09-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   
@@ -1081,7 +1086,7 @@
   
   <url>
     <loc>https://datafibers-community.github.io/categories/machine-learning/</loc>
-    <lastmod>2026-08-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-20T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   
