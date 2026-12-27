@@ -7,10 +7,20 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>Copyright (c) 2026, DataFibers all rights reserved.</copyright>
-    <lastBuildDate>Wed, 23 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://datafibers-community.github.io/tags/claude-code/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Demystifying Claude-Code: Beyond the API Wrapper</title>
+      <link>https://datafibers-community.github.io/blog/2026/12/27/2026-12-27-demystifying-claude-code-beyond-the-api-wrapper/</link>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://datafibers-community.github.io/blog/2026/12/27/2026-12-27-demystifying-claude-code-beyond-the-api-wrapper/</guid>
+      <description>Claude-code, as a concept, often conjures images of simply &amp;ldquo;calling an LLM to write code.&amp;rdquo; While this is the end result, the true technical meat lies in understanding how this interaction is orchestrated, the underlying architectural choices, and the practical challenges faced when integrating LLM-generated code into production systems. This deep dive explores the &amp;ldquo;under-the-hood&amp;rdquo; aspects of claude-code, moving beyond the superficial API calls.
+The Core Components: Beyond a Single Request When we talk about claude-code, we&amp;rsquo;re typically dealing with a multi-stage process, not just a monolithic API call.</description>
+    </item>
     
     <item>
       <title>Unpacking Claude&#39;s Code Brain: A Deep Dive into AI-Native Development</title>
